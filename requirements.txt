@@ -1,0 +1,6 @@
+streamlit
+spacy
+stanza
+pandas
+sumy
+numpy
